@@ -64,6 +64,8 @@ This project is created as part of a college mini project to understand the basi
 
 👨‍💻 Developer
 
+Developer Name: Rehan A. Maner
+
 Project Name: AL-MOMIN – Flat Booking Website
 
 Project Type: College Mini Project
